@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.env
+.gatekeeper-kill
+.gatekeeper-state.json

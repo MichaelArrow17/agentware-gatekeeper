@@ -1,0 +1,3 @@
+{"ts":"2026-11-28T01:30:59.544Z","runId":"2026-11-28T01-30-59-cf91c409","stage":"init","event":"run-started","data":{"repo":"/home/hatch/workspace/agentware-fixtures/test-repo","pr":null,"base":"main","head":"pr-clean","mode":"local","dryRun":true}}
+{"ts":"2026-11-28T01:30:59.545Z","runId":"2026-11-28T01-30-59-cf91c409","stage":"kill","event":"kill-switch-engaged","data":{}}
+{"ts":"2026-11-28T01:30:59.545Z","runId":"2026-11-28T01-30-59-cf91c409","stage":"done","event":"run-finished","data":{"verdict":"needs-human","findings":0,"posted":false,"killed":true}}

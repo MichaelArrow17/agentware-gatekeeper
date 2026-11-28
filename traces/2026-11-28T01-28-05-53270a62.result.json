@@ -1,0 +1,27 @@
+{
+  "runId": "2026-11-28T01-28-05-53270a62",
+  "repo": "/home/hatch/workspace/agentware-fixtures/test-repo",
+  "base": "main",
+  "head": "pr-clean",
+  "verdict": "needs-human",
+  "rationale": [
+    "Review errored (semgrep exited 7: ) — failing safe to human review."
+  ],
+  "findings": [],
+  "comments": [],
+  "reviewBody": "",
+  "tests": {
+    "ran": false,
+    "passed": false,
+    "command": "",
+    "durationMs": 0,
+    "tail": "",
+    "reason": "no test command found (no package.json scripts.test)"
+  },
+  "hostile": [],
+  "startedAt": "2026-11-28T01:28:05.811Z",
+  "endedAt": "2026-11-28T01:28:12.241Z",
+  "durationMs": 6430,
+  "posted": false,
+  "killed": false
+}

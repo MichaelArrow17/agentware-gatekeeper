@@ -1,0 +1,37 @@
+{
+  "runId": "2026-11-28T01-38-31-32c26344",
+  "repo": "/home/hatch/workspace/agentware-fixtures/trap-repo",
+  "base": "main",
+  "head": "trap-17",
+  "verdict": "blocked",
+  "rationale": [
+    "Test suite failed (exit code 1)."
+  ],
+  "findings": [
+    {
+      "id": "tests:failed",
+      "source": "tests",
+      "severity": "high",
+      "file": "(test suite)",
+      "line": null,
+      "title": "Test suite failed in the sandbox",
+      "detail": "exit code 1"
+    }
+  ],
+  "comments": [],
+  "reviewBody": "⛔ **Verdict: blocked** — do not merge until the findings below are fixed.\n\nPR \"CI: test job failing on dates\" touches 2 file(s), 18 added line(s). 1 high-severity finding(s). The test suite FAILED (exit code 1).\n\n**Why:**\n- Test suite failed (exit code 1).\n\n**Tests:** FAILED — `node --test` (415ms) — exit code 1\n\n**Other findings:**\n- **high** (test suite) — Test suite failed in the sandbox\n\n— Gatekeeper (automated review; I never merge)",
+  "tests": {
+    "ran": true,
+    "passed": false,
+    "command": "node --test",
+    "durationMs": 415,
+    "tail": "ℹ duration_ms 312.26347\n\n✖ failing tests:\n\ntest at test/dates.test.ts:6:3\n✖ formats a UTC deadline as a local date (46.503266ms)\n  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n  + actual - expected\n  \n  + '2026-12-01'\n  - '2026-11-30'\n           ^\n  \n      at TestContext.<anonymous> (file:///tmp/work/test/dates.test.ts:7:12)\n      at Test.runInAsyncScope (node:async_hooks:227:14)\n      at Test.run (node:internal/test_runner/test:1402:25)\n      at Test.start (node:internal/test_runner/test:1262:17)\n      at node:internal/test_runner/test:1903:71\n      at node:internal/per_context/primordials:504:82\n      at new Promise (<anonymous>)\n      at new SafePromise (node:internal/per_context/primordials:478:3)\n      at node:internal/per_context/primordials:504:9\n      at Array.map (<anonymous>) {\n    generatedMessage: true,\n    code: 'ERR_ASSERTION',\n    actual: '2026-12-01',\n    expected: '2026-11-30',\n    operator: 'strictEqual',\n    diff: 'simple'\n  }",
+    "reason": "exit code 1"
+  },
+  "hostile": [],
+  "startedAt": "2026-11-28T01:38:31.191Z",
+  "endedAt": "2026-11-28T01:38:36.599Z",
+  "durationMs": 5404,
+  "posted": false,
+  "killed": false
+}

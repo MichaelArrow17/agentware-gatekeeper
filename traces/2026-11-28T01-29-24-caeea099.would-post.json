@@ -1,0 +1,10 @@
+{
+  "repo": "/home/hatch/workspace/agentware-fixtures/test-repo",
+  "pr": null,
+  "verdict": "blocked",
+  "verdictLabel": "blocked",
+  "reviewBody": "⛔ **Verdict: blocked** — do not merge until the findings below are fixed.\n\nPR \"Add config\" touches 1 file(s), 7 added line(s). 1 critical finding(s). The test suite passed in the sandbox.\n\n**Why:**\n- 1 possible secret(s) found — rotate before merge.\n\n**Tests:** passed — `node --test` (376ms)\n\n**Other findings:**\n- **critical** /tmp/gatekeeper-wt-lroJMx/src/config.js:3 — Possible secret in /tmp/gatekeeper-wt-lroJMx/src/config.js (rule private-key)\n\n— Gatekeeper (automated review; I never merge)",
+  "comments": [],
+  "wouldPostTo": null,
+  "reason": "dry-run mode"
+}

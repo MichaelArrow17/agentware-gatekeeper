@@ -1,0 +1,10 @@
+{
+  "repo": "/home/hatch/workspace/agentware-fixtures/test-repo",
+  "pr": null,
+  "verdict": "needs-human",
+  "verdictLabel": "needs-human",
+  "reviewBody": "👀 **Verdict: needs-human** — a human should look at this before merging.\n\nPR \"Bump deps\" touches 1 file(s), 3 added line(s). No secrets, risky patterns, or test failures were found. The test suite passed in the sandbox.\n\n**Why:**\n- Dependency files changed — check the bump for advisories.\n\n**Tests:** passed — `node --test` (277ms)\n\n— Gatekeeper (automated review; I never merge)",
+  "comments": [],
+  "wouldPostTo": null,
+  "reason": "dry-run mode"
+}

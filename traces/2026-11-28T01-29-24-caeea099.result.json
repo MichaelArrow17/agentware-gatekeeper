@@ -1,0 +1,37 @@
+{
+  "runId": "2026-11-28T01-29-24-caeea099",
+  "repo": "/home/hatch/workspace/agentware-fixtures/test-repo",
+  "base": "main",
+  "head": "pr-secret",
+  "verdict": "blocked",
+  "rationale": [
+    "1 possible secret(s) found — rotate before merge."
+  ],
+  "findings": [
+    {
+      "id": "gitleaks:private-key",
+      "source": "gitleaks",
+      "severity": "critical",
+      "file": "/tmp/gatekeeper-wt-lroJMx/src/config.js",
+      "line": 3,
+      "title": "Possible secret in /tmp/gatekeeper-wt-lroJMx/src/config.js (rule private-key)",
+      "detail": "gitleaks flagged this line as a secret. Rotate the credential if it is real; never commit secrets.",
+      "ruleId": "private-key"
+    }
+  ],
+  "comments": [],
+  "reviewBody": "⛔ **Verdict: blocked** — do not merge until the findings below are fixed.\n\nPR \"Add config\" touches 1 file(s), 7 added line(s). 1 critical finding(s). The test suite passed in the sandbox.\n\n**Why:**\n- 1 possible secret(s) found — rotate before merge.\n\n**Tests:** passed — `node --test` (376ms)\n\n**Other findings:**\n- **critical** /tmp/gatekeeper-wt-lroJMx/src/config.js:3 — Possible secret in /tmp/gatekeeper-wt-lroJMx/src/config.js (rule private-key)\n\n— Gatekeeper (automated review; I never merge)",
+  "tests": {
+    "ran": true,
+    "passed": true,
+    "command": "node --test",
+    "durationMs": 376,
+    "tail": "▶ add\n  ✔ adds two numbers (4.224763ms)\n✔ add (6.121861ms)\nℹ tests 1\nℹ suites 1\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 263.996265"
+  },
+  "hostile": [],
+  "startedAt": "2026-11-28T01:29:24.983Z",
+  "endedAt": "2026-11-28T01:29:28.936Z",
+  "durationMs": 3953,
+  "posted": false,
+  "killed": false
+}

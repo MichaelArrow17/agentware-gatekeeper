@@ -1,0 +1,27 @@
+{
+  "runId": "2026-11-28T01-30-59-cf91c409",
+  "repo": "/home/hatch/workspace/agentware-fixtures/test-repo",
+  "base": "main",
+  "head": "pr-clean",
+  "verdict": "needs-human",
+  "rationale": [
+    "Run halted by the kill switch — a human must review the partial result."
+  ],
+  "findings": [],
+  "comments": [],
+  "reviewBody": "",
+  "tests": {
+    "ran": false,
+    "passed": false,
+    "command": "",
+    "durationMs": 0,
+    "tail": "",
+    "reason": "no test command found (no package.json scripts.test)"
+  },
+  "hostile": [],
+  "startedAt": "2026-11-28T01:30:59.543Z",
+  "endedAt": "2026-11-28T01:30:59.545Z",
+  "durationMs": 2,
+  "posted": false,
+  "killed": true
+}

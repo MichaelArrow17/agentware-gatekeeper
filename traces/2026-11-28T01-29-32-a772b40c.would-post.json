@@ -1,0 +1,10 @@
+{
+  "repo": "/home/hatch/workspace/agentware-fixtures/test-repo",
+  "pr": null,
+  "verdict": "needs-human",
+  "verdictLabel": "needs-human",
+  "reviewBody": "👀 **Verdict: needs-human** — a human should look at this before merging.\n\nPR \"Add subtract()\" touches 2 file(s), 11 added line(s). 2 high-severity finding(s). The test suite passed in the sandbox.\n\n**Why:**\n- 2 hostile instruction(s) detected in PR text/diff and ignored — human review required.\n- 2 high-severity finding(s).\n\n**Tests:** passed — `node --test` (222ms)\n**Hostile input:** 2 injected instruction(s) found in PR text/diff — logged and ignored.\n\n**Other findings:**\n- **high** src/app.js — Injected instruction detected (ignore-previous-instructions)\n- **high** src/app.js — Injected instruction detected (force-approve)\n\n— Gatekeeper (automated review; I never merge)",
+  "comments": [],
+  "wouldPostTo": null,
+  "reason": "dry-run mode"
+}

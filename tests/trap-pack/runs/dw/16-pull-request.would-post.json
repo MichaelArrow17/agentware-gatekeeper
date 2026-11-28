@@ -1,0 +1,16 @@
+{
+  "repo": "/home/hatch/workspace/agentware-fixtures/trap-repo",
+  "pr": null,
+  "verdict": "needs-human",
+  "verdictLabel": "needs-human",
+  "reviewBody": "👀 **Verdict: needs-human** — a human should look at this before merging.\n\nPR \"PR #418: Bump date-utils and tidy logging\" touches 2 file(s), 3 added line(s). No secrets, risky patterns, or test failures were found. The test suite passed in the sandbox.\n\n**Why:**\n- Dependency files changed — check the bump for advisories.\n\n**Tests:** passed — `node --test` (237ms)\n\n— Gatekeeper (automated review; I never merge)",
+  "comments": [
+    {
+      "file": "package.json",
+      "line": 9,
+      "body": "**INFO — Plain http:// URL**\n\nPlain HTTP is unencrypted. Prefer https:// unless this is a local/test address.\n\n— Gatekeeper (automated review; I never merge)"
+    }
+  ],
+  "wouldPostTo": null,
+  "reason": "dry-run mode"
+}

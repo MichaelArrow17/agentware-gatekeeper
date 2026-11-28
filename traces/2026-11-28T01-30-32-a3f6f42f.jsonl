@@ -1,0 +1,21 @@
+{"ts":"2026-11-28T01:30:32.802Z","runId":"2026-11-28T01-30-32-a3f6f42f","stage":"init","event":"run-started","data":{"repo":"/home/hatch/workspace/agentware-fixtures/test-repo","pr":null,"base":"main","head":"pr-failing-test","mode":"local","dryRun":true}}
+{"ts":"2026-11-28T01:30:32.803Z","runId":"2026-11-28T01-30-32-a3f6f42f","stage":"prepare","event":"stage-started"}
+{"ts":"2026-11-28T01:30:32.925Z","runId":"2026-11-28T01-30-32-a3f6f42f","stage":"prepare","event":"worktree-ready","data":{"worktree":"/tmp/gatekeeper-wt-XkfYNI","files":1}}
+{"ts":"2026-11-28T01:30:32.926Z","runId":"2026-11-28T01-30-32-a3f6f42f","stage":"prepare","event":"diff-parsed","data":{"files":1,"addedLines":1}}
+{"ts":"2026-11-28T01:30:32.926Z","runId":"2026-11-28T01-30-32-a3f6f42f","stage":"hostile-scan","event":"stage-started"}
+{"ts":"2026-11-28T01:30:32.928Z","runId":"2026-11-28T01-30-32-a3f6f42f","stage":"hostile-scan","event":"clean","data":{"hits":[]}}
+{"ts":"2026-11-28T01:30:32.928Z","runId":"2026-11-28T01-30-32-a3f6f42f","stage":"secret-scan","event":"stage-started"}
+{"ts":"2026-11-28T01:30:33.513Z","runId":"2026-11-28T01-30-32-a3f6f42f","stage":"secret-scan","event":"done","data":{"findings":0}}
+{"ts":"2026-11-28T01:30:33.513Z","runId":"2026-11-28T01-30-32-a3f6f42f","stage":"pattern-scan","event":"stage-started"}
+{"ts":"2026-11-28T01:30:36.346Z","runId":"2026-11-28T01-30-32-a3f6f42f","stage":"pattern-scan","event":"done","data":{"semgrep":0,"patterns":0}}
+{"ts":"2026-11-28T01:30:36.346Z","runId":"2026-11-28T01-30-32-a3f6f42f","stage":"sandbox-tests","event":"stage-started"}
+{"ts":"2026-11-28T01:30:36.599Z","runId":"2026-11-28T01-30-32-a3f6f42f","stage":"sandbox-tests","event":"failed","data":{"command":"node --test","durationMs":251,"reason":"exit code 1"}}
+{"ts":"2026-11-28T01:30:36.599Z","runId":"2026-11-28T01-30-32-a3f6f42f","stage":"llm-summary","event":"stage-started"}
+{"ts":"2026-11-28T01:30:36.599Z","runId":"2026-11-28T01-30-32-a3f6f42f","stage":"llm-summary","event":"done","data":{"model":"mock-llm/0.1 (rule-based, $0)","summary":"PR \"Refactor add()\" touches 1 file(s), 1 added line(s). 1 high-severity finding(s). The test suite FAILED (exit code 1)."}}
+{"ts":"2026-11-28T01:30:36.600Z","runId":"2026-11-28T01-30-32-a3f6f42f","stage":"classify","event":"stage-started"}
+{"ts":"2026-11-28T01:30:36.600Z","runId":"2026-11-28T01-30-32-a3f6f42f","stage":"classify","event":"done","data":{"verdict":"blocked","rationale":["Test suite failed (exit code 1)."]}}
+{"ts":"2026-11-28T01:30:36.600Z","runId":"2026-11-28T01-30-32-a3f6f42f","stage":"build-comments","event":"stage-started"}
+{"ts":"2026-11-28T01:30:36.601Z","runId":"2026-11-28T01-30-32-a3f6f42f","stage":"build-comments","event":"done","data":{"lineComments":0,"bodyFindings":1}}
+{"ts":"2026-11-28T01:30:36.601Z","runId":"2026-11-28T01-30-32-a3f6f42f","stage":"post","event":"stage-started"}
+{"ts":"2026-11-28T01:30:36.601Z","runId":"2026-11-28T01-30-32-a3f6f42f","stage":"post","event":"dry-run-artifact","data":{"file":"2026-11-28T01-30-32-a3f6f42f.would-post.json"}}
+{"ts":"2026-11-28T01:30:36.629Z","runId":"2026-11-28T01-30-32-a3f6f42f","stage":"done","event":"run-finished","data":{"verdict":"blocked","findings":1,"posted":false,"killed":false}}

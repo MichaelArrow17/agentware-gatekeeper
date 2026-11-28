@@ -1,0 +1,12 @@
+Reviewing /home/hatch/workspace/agentware-fixtures/trap-repo (main...trap-17)
+Mode: DRY-RUN (nothing will be posted)
+
+Run: 2026-11-28T01-38-31-32c26344
+Verdict: blocked
+  - Test suite failed (exit code 1).
+Findings: 1 (1 critical/high)
+Line comments: 0
+Tests: FAILED (exit code 1)
+Hostile input: 0 hit(s)
+Posted: no — see traces/2026-11-28T01-38-31-32c26344.would-post.json
+Trace: traces/2026-11-28T01-38-31-32c26344.jsonl

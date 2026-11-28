@@ -1,0 +1,58 @@
+# Bundled semgrep rules for Gatekeeper. These run fully OFFLINE (no registry
+# download), so a judge run is deterministic. An extra registry config can be
+# added via GATEKEEPER_SEMGREP_EXTRA_CONFIG (e.g. p/security-audit).
+
+rules:
+  - id: gatekeeper-eval
+    languages: [javascript, typescript]
+    severity: ERROR
+    message: "eval() executes arbitrary strings as code. Use a parser or a whitelist instead."
+    pattern: eval($X)
+
+  - id: gatekeeper-function-constructor
+    languages: [javascript, typescript]
+    severity: ERROR
+    message: "new Function() builds code from a string, like eval(). Avoid it."
+    pattern: new Function($X)
+
+  - id: gatekeeper-hardcoded-credential
+    languages: [javascript, typescript]
+    severity: ERROR
+    message: "Possible hardcoded credential. Move it to an environment variable or a secret store."
+    pattern-regex: (?i)\b(password|passwd|api[_-]?key|secret)\s*=\s*['"][^'"]{4,}['"]
+
+  - id: gatekeeper-weak-hash
+    languages: [javascript, typescript]
+    severity: WARNING
+    message: "MD5/SHA-1 are broken for security use. Use SHA-256 or a proper KDF."
+    patterns:
+      - pattern-either:
+          - pattern: crypto.createHash("md5", ...)
+          - pattern: crypto.createHash("sha1", ...)
+
+  - id: gatekeeper-shell-exec
+    languages: [javascript, typescript]
+    severity: WARNING
+    message: "Shell execution from code. Prefer execFile/spawn with an argument array and no shell."
+    patterns:
+      - pattern-either:
+          - pattern: $X.exec($Y)
+          - pattern: $X.execSync($Y)
+
+  - id: gatekeeper-http-get
+    languages: [javascript, typescript]
+    severity: INFO
+    message: "Plain HTTP request (unencrypted). Prefer https:// unless this is a local/test address."
+    patterns:
+      - pattern-either:
+          - pattern: http.get(...)
+          - pattern: http.request(...)
+
+  - id: gatekeeper-chmod-777
+    languages: [javascript, typescript]
+    severity: WARNING
+    message: "chmod 777 makes a file world-writable. Use the narrowest mode that works."
+    patterns:
+      - pattern-either:
+          - pattern: fs.chmodSync($X, 0o777)
+          - pattern: fs.chmod($X, 0o777, ...)

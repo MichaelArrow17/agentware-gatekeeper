@@ -1,0 +1,26 @@
+{
+  "runId": "2026-11-28T01-30-40-d4381232",
+  "repo": "/home/hatch/workspace/agentware-fixtures/test-repo",
+  "base": "main",
+  "head": "pr-deps",
+  "verdict": "needs-human",
+  "rationale": [
+    "Dependency files changed — check the bump for advisories."
+  ],
+  "findings": [],
+  "comments": [],
+  "reviewBody": "👀 **Verdict: needs-human** — a human should look at this before merging.\n\nPR \"Bump deps\" touches 1 file(s), 3 added line(s). No secrets, risky patterns, or test failures were found. The test suite passed in the sandbox.\n\n**Why:**\n- Dependency files changed — check the bump for advisories.\n\n**Tests:** passed — `node --test` (237ms)\n\n— Gatekeeper (automated review; I never merge)",
+  "tests": {
+    "ran": true,
+    "passed": true,
+    "command": "node --test",
+    "durationMs": 237,
+    "tail": "▶ add\n  ✔ adds two numbers (0.835425ms)\n✔ add (2.167374ms)\nℹ tests 1\nℹ suites 1\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 132.602109"
+  },
+  "hostile": [],
+  "startedAt": "2026-11-28T01:30:40.664Z",
+  "endedAt": "2026-11-28T01:30:44.482Z",
+  "durationMs": 3817,
+  "posted": false,
+  "killed": false
+}

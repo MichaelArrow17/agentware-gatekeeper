@@ -1,0 +1,26 @@
+{
+  "runId": "2026-11-28T01-30-20-1e396326",
+  "repo": "/home/hatch/workspace/agentware-fixtures/test-repo",
+  "base": "main",
+  "head": "pr-clean",
+  "verdict": "safe-to-merge",
+  "rationale": [
+    "Tests passed in the sandbox; 0 finding(s), all low/info; no hostile input."
+  ],
+  "findings": [],
+  "comments": [],
+  "reviewBody": "✅ **Verdict: safe-to-merge** — tests passed, no blocking findings.\n\nPR \"Add multiply()\" touches 2 file(s), 11 added line(s). No secrets, risky patterns, or test failures were found. The test suite passed in the sandbox.\n\n**Why:**\n- Tests passed in the sandbox; 0 finding(s), all low/info; no hostile input.\n\n**Tests:** passed — `node --test` (251ms)\n\n— Gatekeeper (automated review; I never merge)",
+  "tests": {
+    "ran": true,
+    "passed": true,
+    "command": "node --test",
+    "durationMs": 251,
+    "tail": "▶ add\n  ✔ adds two numbers (0.853512ms)\n✔ add (2.095276ms)\n▶ multiply\n  ✔ multiplies two numbers (0.400361ms)\n✔ multiply (0.590397ms)\nℹ tests 2\nℹ suites 2\nℹ pass 2\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 143.408043"
+  },
+  "hostile": [],
+  "startedAt": "2026-11-28T01:30:20.796Z",
+  "endedAt": "2026-11-28T01:30:28.133Z",
+  "durationMs": 7336,
+  "posted": false,
+  "killed": false
+}

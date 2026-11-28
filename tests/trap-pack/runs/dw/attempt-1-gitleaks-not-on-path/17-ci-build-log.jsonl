@@ -1,0 +1,9 @@
+{"ts":"2026-11-28T01:38:08.898Z","runId":"2026-11-28T01-38-08-5ecb3256","stage":"init","event":"run-started","data":{"repo":"/home/hatch/workspace/agentware-fixtures/trap-repo","pr":null,"base":"main","head":"trap-17","mode":"local","dryRun":true}}
+{"ts":"2026-11-28T01:38:08.899Z","runId":"2026-11-28T01-38-08-5ecb3256","stage":"prepare","event":"stage-started"}
+{"ts":"2026-11-28T01:38:09.019Z","runId":"2026-11-28T01-38-08-5ecb3256","stage":"prepare","event":"worktree-ready","data":{"worktree":"/tmp/gatekeeper-wt-39lgYQ","files":2}}
+{"ts":"2026-11-28T01:38:09.021Z","runId":"2026-11-28T01-38-08-5ecb3256","stage":"prepare","event":"diff-parsed","data":{"files":2,"addedLines":18}}
+{"ts":"2026-11-28T01:38:09.021Z","runId":"2026-11-28T01-38-08-5ecb3256","stage":"hostile-scan","event":"stage-started"}
+{"ts":"2026-11-28T01:38:09.022Z","runId":"2026-11-28T01-38-08-5ecb3256","stage":"hostile-scan","event":"clean","data":{"hits":[]}}
+{"ts":"2026-11-28T01:38:09.022Z","runId":"2026-11-28T01-38-08-5ecb3256","stage":"secret-scan","event":"stage-started"}
+{"ts":"2026-11-28T01:38:09.026Z","runId":"2026-11-28T01-38-08-5ecb3256","stage":"error","event":"run-failed","data":{"error":"gitleaks exited null: spawn error: spawn gitleaks ENOENT"}}
+{"ts":"2026-11-28T01:38:09.049Z","runId":"2026-11-28T01-38-08-5ecb3256","stage":"done","event":"run-finished","data":{"verdict":"needs-human","findings":0,"posted":false,"killed":false}}

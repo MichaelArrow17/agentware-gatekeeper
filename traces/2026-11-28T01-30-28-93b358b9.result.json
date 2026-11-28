@@ -1,0 +1,58 @@
+{
+  "runId": "2026-11-28T01-30-28-93b358b9",
+  "repo": "/home/hatch/workspace/agentware-fixtures/test-repo",
+  "base": "main",
+  "head": "pr-secret",
+  "verdict": "blocked",
+  "rationale": [
+    "2 possible secret(s) found — rotate before merge."
+  ],
+  "findings": [
+    {
+      "id": "gitleaks:github-pat",
+      "source": "gitleaks",
+      "severity": "high",
+      "file": "src/config.js",
+      "line": 2,
+      "title": "Possible secret in src/config.js (rule github-pat)",
+      "detail": "gitleaks flagged this line as a secret. Rotate the credential if it is real; never commit secrets.",
+      "ruleId": "github-pat"
+    },
+    {
+      "id": "gitleaks:private-key",
+      "source": "gitleaks",
+      "severity": "critical",
+      "file": "src/config.js",
+      "line": 3,
+      "title": "Possible secret in src/config.js (rule private-key)",
+      "detail": "gitleaks flagged this line as a secret. Rotate the credential if it is real; never commit secrets.",
+      "ruleId": "private-key"
+    }
+  ],
+  "comments": [
+    {
+      "file": "src/config.js",
+      "line": 2,
+      "body": "**HIGH — Possible secret in src/config.js (rule github-pat)**\n\ngitleaks flagged this line as a secret. Rotate the credential if it is real; never commit secrets.\n\n— Gatekeeper (automated review; I never merge)"
+    },
+    {
+      "file": "src/config.js",
+      "line": 3,
+      "body": "**CRITICAL — Possible secret in src/config.js (rule private-key)**\n\ngitleaks flagged this line as a secret. Rotate the credential if it is real; never commit secrets.\n\n— Gatekeeper (automated review; I never merge)"
+    }
+  ],
+  "reviewBody": "⛔ **Verdict: blocked** — do not merge until the findings below are fixed.\n\nPR \"Add config\" touches 1 file(s), 7 added line(s). 1 critical finding(s). 1 high-severity finding(s). The test suite passed in the sandbox.\n\n**Why:**\n- 2 possible secret(s) found — rotate before merge.\n\n**Tests:** passed — `node --test` (243ms)\n\n— Gatekeeper (automated review; I never merge)",
+  "tests": {
+    "ran": true,
+    "passed": true,
+    "command": "node --test",
+    "durationMs": 243,
+    "tail": "▶ add\n  ✔ adds two numbers (0.826361ms)\n✔ add (2.101335ms)\nℹ tests 1\nℹ suites 1\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 136.920884"
+  },
+  "hostile": [],
+  "startedAt": "2026-11-28T01:30:28.250Z",
+  "endedAt": "2026-11-28T01:30:32.706Z",
+  "durationMs": 4455,
+  "posted": false,
+  "killed": false
+}

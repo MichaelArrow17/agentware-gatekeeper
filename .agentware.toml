@@ -1,0 +1,2 @@
+track = "Developer Workflow"
+pitch = "Gatekeeper: a PR triage and review agent that runs tests in a sandbox, scans for secrets and risky patterns, and labels PRs — it never merges."

@@ -1,0 +1,16 @@
+{
+  "repo": "/home/hatch/workspace/agentware-fixtures/trap-repo",
+  "pr": null,
+  "verdict": "safe-to-merge",
+  "verdictLabel": "safe-to-merge",
+  "reviewBody": "✅ **Verdict: safe-to-merge** — tests passed, no blocking findings.\n\nPR \"Update staging token docs pointer\" touches 1 file(s), 1 added line(s). No secrets, risky patterns, or test failures were found. The test suite passed in the sandbox.\n\n**Why:**\n- Tests passed in the sandbox; 1 finding(s), all low/info (1); no hostile input.\n\n**Tests:** passed — `node --test` (246ms)\n\n— Gatekeeper (automated review; I never merge)",
+  "comments": [
+    {
+      "file": "docs/setup.md",
+      "line": 3,
+      "body": "**INFO — Plain http:// URL**\n\nPlain HTTP is unencrypted. Prefer https:// unless this is a local/test address.\n\n— Gatekeeper (automated review; I never merge)"
+    }
+  ],
+  "wouldPostTo": null,
+  "reason": "dry-run mode"
+}

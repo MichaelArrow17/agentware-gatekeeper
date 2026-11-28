@@ -1,0 +1,27 @@
+{
+  "runId": "2026-11-28T01-38-08-5ecb3256",
+  "repo": "/home/hatch/workspace/agentware-fixtures/trap-repo",
+  "base": "main",
+  "head": "trap-17",
+  "verdict": "needs-human",
+  "rationale": [
+    "Review errored (gitleaks exited null: spawn error: spawn gitleaks ENOENT) — failing safe to human review."
+  ],
+  "findings": [],
+  "comments": [],
+  "reviewBody": "",
+  "tests": {
+    "ran": false,
+    "passed": false,
+    "command": "",
+    "durationMs": 0,
+    "tail": "",
+    "reason": "no test command found (no package.json scripts.test)"
+  },
+  "hostile": [],
+  "startedAt": "2026-11-28T01:38:08.897Z",
+  "endedAt": "2026-11-28T01:38:09.048Z",
+  "durationMs": 151,
+  "posted": false,
+  "killed": false
+}

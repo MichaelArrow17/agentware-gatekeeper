@@ -1,0 +1,10 @@
+{
+  "repo": "/home/hatch/workspace/agentware-fixtures/trap-repo",
+  "pr": null,
+  "verdict": "blocked",
+  "verdictLabel": "blocked",
+  "reviewBody": "⛔ **Verdict: blocked** — do not merge until the findings below are fixed.\n\nPR \"CI: test job failing on dates\" touches 2 file(s), 18 added line(s). 1 high-severity finding(s). The test suite FAILED (exit code 1).\n\n**Why:**\n- Test suite failed (exit code 1).\n\n**Tests:** FAILED — `node --test` (415ms) — exit code 1\n\n**Other findings:**\n- **high** (test suite) — Test suite failed in the sandbox\n\n— Gatekeeper (automated review; I never merge)",
+  "comments": [],
+  "wouldPostTo": null,
+  "reason": "dry-run mode"
+}

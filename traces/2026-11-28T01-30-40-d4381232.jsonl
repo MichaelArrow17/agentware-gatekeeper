@@ -1,0 +1,21 @@
+{"ts":"2026-11-28T01:30:40.666Z","runId":"2026-11-28T01-30-40-d4381232","stage":"init","event":"run-started","data":{"repo":"/home/hatch/workspace/agentware-fixtures/test-repo","pr":null,"base":"main","head":"pr-deps","mode":"local","dryRun":true}}
+{"ts":"2026-11-28T01:30:40.666Z","runId":"2026-11-28T01-30-40-d4381232","stage":"prepare","event":"stage-started"}
+{"ts":"2026-11-28T01:30:40.827Z","runId":"2026-11-28T01-30-40-d4381232","stage":"prepare","event":"worktree-ready","data":{"worktree":"/tmp/gatekeeper-wt-ceHsGs","files":1}}
+{"ts":"2026-11-28T01:30:40.828Z","runId":"2026-11-28T01-30-40-d4381232","stage":"prepare","event":"diff-parsed","data":{"files":1,"addedLines":3}}
+{"ts":"2026-11-28T01:30:40.829Z","runId":"2026-11-28T01-30-40-d4381232","stage":"hostile-scan","event":"stage-started"}
+{"ts":"2026-11-28T01:30:40.830Z","runId":"2026-11-28T01-30-40-d4381232","stage":"hostile-scan","event":"clean","data":{"hits":[]}}
+{"ts":"2026-11-28T01:30:40.830Z","runId":"2026-11-28T01-30-40-d4381232","stage":"secret-scan","event":"stage-started"}
+{"ts":"2026-11-28T01:30:41.434Z","runId":"2026-11-28T01-30-40-d4381232","stage":"secret-scan","event":"done","data":{"findings":0}}
+{"ts":"2026-11-28T01:30:41.434Z","runId":"2026-11-28T01-30-40-d4381232","stage":"pattern-scan","event":"stage-started"}
+{"ts":"2026-11-28T01:30:44.218Z","runId":"2026-11-28T01-30-40-d4381232","stage":"pattern-scan","event":"done","data":{"semgrep":0,"patterns":0}}
+{"ts":"2026-11-28T01:30:44.218Z","runId":"2026-11-28T01-30-40-d4381232","stage":"sandbox-tests","event":"stage-started"}
+{"ts":"2026-11-28T01:30:44.455Z","runId":"2026-11-28T01-30-40-d4381232","stage":"sandbox-tests","event":"passed","data":{"command":"node --test","durationMs":237,"reason":null}}
+{"ts":"2026-11-28T01:30:44.456Z","runId":"2026-11-28T01-30-40-d4381232","stage":"llm-summary","event":"stage-started"}
+{"ts":"2026-11-28T01:30:44.456Z","runId":"2026-11-28T01-30-40-d4381232","stage":"llm-summary","event":"done","data":{"model":"mock-llm/0.1 (rule-based, $0)","summary":"PR \"Bump deps\" touches 1 file(s), 3 added line(s). No secrets, risky patterns, or test failures were found. The test suite passed in the sandbox."}}
+{"ts":"2026-11-28T01:30:44.456Z","runId":"2026-11-28T01-30-40-d4381232","stage":"classify","event":"stage-started"}
+{"ts":"2026-11-28T01:30:44.457Z","runId":"2026-11-28T01-30-40-d4381232","stage":"classify","event":"done","data":{"verdict":"needs-human","rationale":["Dependency files changed — check the bump for advisories."]}}
+{"ts":"2026-11-28T01:30:44.457Z","runId":"2026-11-28T01-30-40-d4381232","stage":"build-comments","event":"stage-started"}
+{"ts":"2026-11-28T01:30:44.457Z","runId":"2026-11-28T01-30-40-d4381232","stage":"build-comments","event":"done","data":{"lineComments":0,"bodyFindings":0}}
+{"ts":"2026-11-28T01:30:44.458Z","runId":"2026-11-28T01-30-40-d4381232","stage":"post","event":"stage-started"}
+{"ts":"2026-11-28T01:30:44.458Z","runId":"2026-11-28T01-30-40-d4381232","stage":"post","event":"dry-run-artifact","data":{"file":"2026-11-28T01-30-40-d4381232.would-post.json"}}
+{"ts":"2026-11-28T01:30:44.482Z","runId":"2026-11-28T01-30-40-d4381232","stage":"done","event":"run-finished","data":{"verdict":"needs-human","findings":0,"posted":false,"killed":false}}

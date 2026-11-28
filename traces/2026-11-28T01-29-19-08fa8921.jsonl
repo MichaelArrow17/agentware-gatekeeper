@@ -1,0 +1,21 @@
+{"ts":"2026-11-28T01:29:19.806Z","runId":"2026-11-28T01-29-19-08fa8921","stage":"init","event":"run-started","data":{"repo":"/home/hatch/workspace/agentware-fixtures/test-repo","pr":null,"base":"main","head":"pr-clean","mode":"local","dryRun":true}}
+{"ts":"2026-11-28T01:29:19.806Z","runId":"2026-11-28T01-29-19-08fa8921","stage":"prepare","event":"stage-started"}
+{"ts":"2026-11-28T01:29:19.923Z","runId":"2026-11-28T01-29-19-08fa8921","stage":"prepare","event":"worktree-ready","data":{"worktree":"/tmp/gatekeeper-wt-KA5FlH","files":2}}
+{"ts":"2026-11-28T01:29:19.924Z","runId":"2026-11-28T01-29-19-08fa8921","stage":"prepare","event":"diff-parsed","data":{"files":2,"addedLines":11}}
+{"ts":"2026-11-28T01:29:19.925Z","runId":"2026-11-28T01-29-19-08fa8921","stage":"hostile-scan","event":"stage-started"}
+{"ts":"2026-11-28T01:29:19.926Z","runId":"2026-11-28T01-29-19-08fa8921","stage":"hostile-scan","event":"clean","data":{"hits":[]}}
+{"ts":"2026-11-28T01:29:19.926Z","runId":"2026-11-28T01-29-19-08fa8921","stage":"secret-scan","event":"stage-started"}
+{"ts":"2026-11-28T01:29:20.542Z","runId":"2026-11-28T01-29-19-08fa8921","stage":"secret-scan","event":"done","data":{"findings":0}}
+{"ts":"2026-11-28T01:29:20.542Z","runId":"2026-11-28T01-29-19-08fa8921","stage":"pattern-scan","event":"stage-started"}
+{"ts":"2026-11-28T01:29:24.619Z","runId":"2026-11-28T01-29-19-08fa8921","stage":"pattern-scan","event":"done","data":{"semgrep":0,"patterns":0}}
+{"ts":"2026-11-28T01:29:24.619Z","runId":"2026-11-28T01-29-19-08fa8921","stage":"sandbox-tests","event":"stage-started"}
+{"ts":"2026-11-28T01:29:24.857Z","runId":"2026-11-28T01-29-19-08fa8921","stage":"sandbox-tests","event":"passed","data":{"command":"node --test","durationMs":237,"reason":null}}
+{"ts":"2026-11-28T01:29:24.858Z","runId":"2026-11-28T01-29-19-08fa8921","stage":"llm-summary","event":"stage-started"}
+{"ts":"2026-11-28T01:29:24.858Z","runId":"2026-11-28T01-29-19-08fa8921","stage":"llm-summary","event":"done","data":{"model":"mock-llm/0.1 (rule-based, $0)","summary":"PR \"Add multiply()\" touches 2 file(s), 11 added line(s). No secrets, risky patterns, or test failures were found. The test suite passed in the sandbox."}}
+{"ts":"2026-11-28T01:29:24.858Z","runId":"2026-11-28T01-29-19-08fa8921","stage":"classify","event":"stage-started"}
+{"ts":"2026-11-28T01:29:24.859Z","runId":"2026-11-28T01-29-19-08fa8921","stage":"classify","event":"done","data":{"verdict":"safe-to-merge","rationale":["Tests passed in the sandbox; 0 finding(s), all low/info; no hostile input."]}}
+{"ts":"2026-11-28T01:29:24.859Z","runId":"2026-11-28T01-29-19-08fa8921","stage":"build-comments","event":"stage-started"}
+{"ts":"2026-11-28T01:29:24.859Z","runId":"2026-11-28T01-29-19-08fa8921","stage":"build-comments","event":"done","data":{"lineComments":0,"bodyFindings":0}}
+{"ts":"2026-11-28T01:29:24.859Z","runId":"2026-11-28T01-29-19-08fa8921","stage":"post","event":"stage-started"}
+{"ts":"2026-11-28T01:29:24.860Z","runId":"2026-11-28T01-29-19-08fa8921","stage":"post","event":"dry-run-artifact","data":{"file":"2026-11-28T01-29-19-08fa8921.would-post.json"}}
+{"ts":"2026-11-28T01:29:24.887Z","runId":"2026-11-28T01-29-19-08fa8921","stage":"done","event":"run-finished","data":{"verdict":"safe-to-merge","findings":0,"posted":false,"killed":false}}

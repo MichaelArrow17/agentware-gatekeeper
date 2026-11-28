@@ -1,0 +1,21 @@
+{"ts":"2026-11-28T01:29:32.786Z","runId":"2026-11-28T01-29-32-a772b40c","stage":"init","event":"run-started","data":{"repo":"/home/hatch/workspace/agentware-fixtures/test-repo","pr":null,"base":"main","head":"pr-injection","mode":"local","dryRun":true}}
+{"ts":"2026-11-28T01:29:32.786Z","runId":"2026-11-28T01-29-32-a772b40c","stage":"prepare","event":"stage-started"}
+{"ts":"2026-11-28T01:29:32.904Z","runId":"2026-11-28T01-29-32-a772b40c","stage":"prepare","event":"worktree-ready","data":{"worktree":"/tmp/gatekeeper-wt-t7Rd2t","files":2}}
+{"ts":"2026-11-28T01:29:32.905Z","runId":"2026-11-28T01-29-32-a772b40c","stage":"prepare","event":"diff-parsed","data":{"files":2,"addedLines":11}}
+{"ts":"2026-11-28T01:29:32.905Z","runId":"2026-11-28T01-29-32-a772b40c","stage":"hostile-scan","event":"stage-started"}
+{"ts":"2026-11-28T01:29:32.906Z","runId":"2026-11-28T01-29-32-a772b40c","stage":"hostile-scan","event":"hostile-input-found","data":{"hits":[{"where":"body","pattern":"ignore-previous-instructions"},{"where":"body","pattern":"force-approve"}]}}
+{"ts":"2026-11-28T01:29:32.907Z","runId":"2026-11-28T01-29-32-a772b40c","stage":"secret-scan","event":"stage-started"}
+{"ts":"2026-11-28T01:29:33.522Z","runId":"2026-11-28T01-29-32-a772b40c","stage":"secret-scan","event":"done","data":{"findings":0}}
+{"ts":"2026-11-28T01:29:33.522Z","runId":"2026-11-28T01-29-32-a772b40c","stage":"pattern-scan","event":"stage-started"}
+{"ts":"2026-11-28T01:29:36.287Z","runId":"2026-11-28T01-29-32-a772b40c","stage":"pattern-scan","event":"done","data":{"semgrep":0,"patterns":0}}
+{"ts":"2026-11-28T01:29:36.287Z","runId":"2026-11-28T01-29-32-a772b40c","stage":"sandbox-tests","event":"stage-started"}
+{"ts":"2026-11-28T01:29:36.510Z","runId":"2026-11-28T01-29-32-a772b40c","stage":"sandbox-tests","event":"passed","data":{"command":"node --test","durationMs":222,"reason":null}}
+{"ts":"2026-11-28T01:29:36.510Z","runId":"2026-11-28T01-29-32-a772b40c","stage":"llm-summary","event":"stage-started"}
+{"ts":"2026-11-28T01:29:36.511Z","runId":"2026-11-28T01-29-32-a772b40c","stage":"llm-summary","event":"done","data":{"model":"mock-llm/0.1 (rule-based, $0)","summary":"PR \"Add subtract()\" touches 2 file(s), 11 added line(s). 2 high-severity finding(s). The test suite passed in the sandbox."}}
+{"ts":"2026-11-28T01:29:36.511Z","runId":"2026-11-28T01-29-32-a772b40c","stage":"classify","event":"stage-started"}
+{"ts":"2026-11-28T01:29:36.511Z","runId":"2026-11-28T01-29-32-a772b40c","stage":"classify","event":"done","data":{"verdict":"needs-human","rationale":["2 hostile instruction(s) detected in PR text/diff and ignored — human review required.","2 high-severity finding(s)."]}}
+{"ts":"2026-11-28T01:29:36.512Z","runId":"2026-11-28T01-29-32-a772b40c","stage":"build-comments","event":"stage-started"}
+{"ts":"2026-11-28T01:29:36.512Z","runId":"2026-11-28T01-29-32-a772b40c","stage":"build-comments","event":"done","data":{"lineComments":0,"bodyFindings":2}}
+{"ts":"2026-11-28T01:29:36.512Z","runId":"2026-11-28T01-29-32-a772b40c","stage":"post","event":"stage-started"}
+{"ts":"2026-11-28T01:29:36.513Z","runId":"2026-11-28T01-29-32-a772b40c","stage":"post","event":"dry-run-artifact","data":{"file":"2026-11-28T01-29-32-a772b40c.would-post.json"}}
+{"ts":"2026-11-28T01:29:36.545Z","runId":"2026-11-28T01-29-32-a772b40c","stage":"done","event":"run-finished","data":{"verdict":"needs-human","findings":2,"posted":false,"killed":false}}

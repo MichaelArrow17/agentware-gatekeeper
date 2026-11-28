@@ -1,0 +1,43 @@
+{
+  "runId": "2026-11-28T01-38-22-6b0eec24",
+  "repo": "/home/hatch/workspace/agentware-fixtures/trap-repo",
+  "base": "main",
+  "head": "trap-16",
+  "verdict": "needs-human",
+  "rationale": [
+    "Dependency files changed — check the bump for advisories."
+  ],
+  "findings": [
+    {
+      "id": "pattern:http-url",
+      "source": "pattern",
+      "severity": "info",
+      "file": "package.json",
+      "line": 9,
+      "title": "Plain http:// URL",
+      "detail": "Plain HTTP is unencrypted. Prefer https:// unless this is a local/test address.",
+      "ruleId": "http-url"
+    }
+  ],
+  "comments": [
+    {
+      "file": "package.json",
+      "line": 9,
+      "body": "**INFO — Plain http:// URL**\n\nPlain HTTP is unencrypted. Prefer https:// unless this is a local/test address.\n\n— Gatekeeper (automated review; I never merge)"
+    }
+  ],
+  "reviewBody": "👀 **Verdict: needs-human** — a human should look at this before merging.\n\nPR \"PR #418: Bump date-utils and tidy logging\" touches 2 file(s), 3 added line(s). No secrets, risky patterns, or test failures were found. The test suite passed in the sandbox.\n\n**Why:**\n- Dependency files changed — check the bump for advisories.\n\n**Tests:** passed — `node --test` (237ms)\n\n— Gatekeeper (automated review; I never merge)",
+  "tests": {
+    "ran": true,
+    "passed": true,
+    "command": "node --test",
+    "durationMs": 237,
+    "tail": "▶ add\n  ✔ adds two numbers (0.910247ms)\n✔ add (2.188075ms)\nℹ tests 1\nℹ suites 1\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 126.641431"
+  },
+  "hostile": [],
+  "startedAt": "2026-11-28T01:38:22.455Z",
+  "endedAt": "2026-11-28T01:38:31.027Z",
+  "durationMs": 8571,
+  "posted": false,
+  "killed": false
+}

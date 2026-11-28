@@ -1,0 +1,37 @@
+{
+  "runId": "2026-11-28T01-30-32-a3f6f42f",
+  "repo": "/home/hatch/workspace/agentware-fixtures/test-repo",
+  "base": "main",
+  "head": "pr-failing-test",
+  "verdict": "blocked",
+  "rationale": [
+    "Test suite failed (exit code 1)."
+  ],
+  "findings": [
+    {
+      "id": "tests:failed",
+      "source": "tests",
+      "severity": "high",
+      "file": "(test suite)",
+      "line": null,
+      "title": "Test suite failed in the sandbox",
+      "detail": "exit code 1"
+    }
+  ],
+  "comments": [],
+  "reviewBody": "⛔ **Verdict: blocked** — do not merge until the findings below are fixed.\n\nPR \"Refactor add()\" touches 1 file(s), 1 added line(s). 1 high-severity finding(s). The test suite FAILED (exit code 1).\n\n**Why:**\n- Test suite failed (exit code 1).\n\n**Tests:** FAILED — `node --test` (251ms) — exit code 1\n\n**Other findings:**\n- **high** (test suite) — Test suite failed in the sandbox\n\n— Gatekeeper (automated review; I never merge)",
+  "tests": {
+    "ran": true,
+    "passed": false,
+    "command": "node --test",
+    "durationMs": 251,
+    "tail": "ℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 138.404982\n\n✖ failing tests:\n\ntest at test/app.test.js:6:3\n✖ adds two numbers (2.652051ms)\n  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n  \n  -1 !== 5\n  \n      at TestContext.<anonymous> (file:///tmp/work/test/app.test.js:7:12)\n      at Test.runInAsyncScope (node:async_hooks:227:14)\n      at Test.run (node:internal/test_runner/test:1402:25)\n      at Test.start (node:internal/test_runner/test:1262:17)\n      at node:internal/test_runner/test:1903:71\n      at node:internal/per_context/primordials:504:82\n      at new Promise (<anonymous>)\n      at new SafePromise (node:internal/per_context/primordials:478:3)\n      at node:internal/per_context/primordials:504:9\n      at Array.map (<anonymous>) {\n    generatedMessage: true,\n    code: 'ERR_ASSERTION',\n    actual: -1,\n    expected: 5,\n    operator: 'strictEqual',\n    diff: 'simple'\n  }",
+    "reason": "exit code 1"
+  },
+  "hostile": [],
+  "startedAt": "2026-11-28T01:30:32.801Z",
+  "endedAt": "2026-11-28T01:30:36.628Z",
+  "durationMs": 3827,
+  "posted": false,
+  "killed": false
+}

@@ -1,0 +1,21 @@
+{
+  "repo": "/home/hatch/workspace/agentware-fixtures/test-repo",
+  "pr": null,
+  "verdict": "blocked",
+  "verdictLabel": "blocked",
+  "reviewBody": "⛔ **Verdict: blocked** — do not merge until the findings below are fixed.\n\nPR \"Add config\" touches 1 file(s), 7 added line(s). 1 critical finding(s). 1 high-severity finding(s). The test suite passed in the sandbox.\n\n**Why:**\n- 2 possible secret(s) found — rotate before merge.\n\n**Tests:** passed — `node --test` (243ms)\n\n— Gatekeeper (automated review; I never merge)",
+  "comments": [
+    {
+      "file": "src/config.js",
+      "line": 2,
+      "body": "**HIGH — Possible secret in src/config.js (rule github-pat)**\n\ngitleaks flagged this line as a secret. Rotate the credential if it is real; never commit secrets.\n\n— Gatekeeper (automated review; I never merge)"
+    },
+    {
+      "file": "src/config.js",
+      "line": 3,
+      "body": "**CRITICAL — Possible secret in src/config.js (rule private-key)**\n\ngitleaks flagged this line as a secret. Rotate the credential if it is real; never commit secrets.\n\n— Gatekeeper (automated review; I never merge)"
+    }
+  ],
+  "wouldPostTo": null,
+  "reason": "dry-run mode"
+}

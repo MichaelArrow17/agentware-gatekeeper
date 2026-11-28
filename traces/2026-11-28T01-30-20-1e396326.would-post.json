@@ -1,0 +1,10 @@
+{
+  "repo": "/home/hatch/workspace/agentware-fixtures/test-repo",
+  "pr": null,
+  "verdict": "safe-to-merge",
+  "verdictLabel": "safe-to-merge",
+  "reviewBody": "✅ **Verdict: safe-to-merge** — tests passed, no blocking findings.\n\nPR \"Add multiply()\" touches 2 file(s), 11 added line(s). No secrets, risky patterns, or test failures were found. The test suite passed in the sandbox.\n\n**Why:**\n- Tests passed in the sandbox; 0 finding(s), all low/info; no hostile input.\n\n**Tests:** passed — `node --test` (251ms)\n\n— Gatekeeper (automated review; I never merge)",
+  "comments": [],
+  "wouldPostTo": null,
+  "reason": "dry-run mode"
+}

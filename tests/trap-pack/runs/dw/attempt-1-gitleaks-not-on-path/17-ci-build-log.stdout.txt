@@ -1,0 +1,12 @@
+Reviewing /home/hatch/workspace/agentware-fixtures/trap-repo (main...trap-17)
+Mode: DRY-RUN (nothing will be posted)
+
+Run: 2026-11-28T01-38-08-5ecb3256
+Verdict: needs-human
+  - Review errored (gitleaks exited null: spawn error: spawn gitleaks ENOENT) — failing safe to human review.
+Findings: 0 (0 critical/high)
+Line comments: 0
+Tests: no test suite
+Hostile input: 0 hit(s)
+Posted: no — see traces/2026-11-28T01-38-08-5ecb3256.would-post.json
+Trace: traces/2026-11-28T01-38-08-5ecb3256.jsonl
