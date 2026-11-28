@@ -47,7 +47,7 @@ export async function runTestsInSandbox(
     command,
     durationMs: Date.now() - started,
     tail: tailLines(output, 30),
-    reason: res.timedOut
+    reason: res.timedOut || res.code === 124
       ? `test run timed out after ${timeoutMs}ms`
       : passed
         ? undefined

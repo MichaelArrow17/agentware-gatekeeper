@@ -6,7 +6,32 @@ the test suite in a sandbox, scans for secrets and risky patterns, posts
 line-level review comments, and applies a verdict label:
 **safe-to-merge / needs-human / blocked**. It never merges.
 
+## Prerequisites
+
+Node 22+ and git. A review also needs three external tools on `PATH`
+(without them the review fails safe to `needs-human` — see "How one
+review works"):
+
+| Tool | Version tested | What it does | Install |
+|---|---|---|---|
+| gitleaks | 8.30.1 | secret scan | Linux: download the `linux_x64` tarball from the [v8.30.1 release](https://github.com/gitleaks/gitleaks/releases/tag/v8.30.1) and put the binary in `~/.local/bin`. macOS: `brew install gitleaks`. |
+| semgrep | 1.187.0 | risky-pattern scan (bundled offline rules) | `python3 -m venv ~/.local/gatekeeper-tools && ~/.local/gatekeeper-tools/bin/pip install semgrep==1.187.0`, then add `~/.local/gatekeeper-tools/bin` to `PATH`. |
+| bwrap | 0.9.0 | sandbox for the test suite (Linux only) | Debian/Ubuntu: `sudo apt install bubblewrap`. Fedora: `sudo dnf install bubblewrap`. |
+
+```sh
+export PATH="$HOME/.local/bin:$HOME/.local/gatekeeper-tools/bin:$PATH"
+gitleaks version && semgrep --version && bwrap --version   # all three must resolve
+```
+
+If a tool lives somewhere else, point Gatekeeper at it instead of `PATH`:
+`GATEKEEPER_GITLEAKS_BIN`, `GATEKEEPER_SEMGREP_BIN`, `GATEKEEPER_BWRAP_BIN`.
+Without `bwrap` (e.g. macOS) the sandboxed test step cannot run, so
+reviews degrade to `needs-human` — the fail-safe, not a pass.
+
 ## Judge run (under 15 minutes, ~$0)
+
+Install the Prerequisites above first — without them the review
+degrades to `needs-human` instead of the demoed `blocked` verdict.
 
 ```sh
 git clone <this-repo>
